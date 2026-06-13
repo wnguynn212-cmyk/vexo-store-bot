@@ -1,3 +1,14 @@
+import express from 'express';
+const app = express();
+const port = process.env.PORT || 3000;
+
+app.get('/', (req, res) => {
+  res.send('Bot Vexo Store đang chạy online!');
+});
+
+app.listen(port, () => {
+  console.log(`Máy chủ ảo đang chạy ở cổng ${port}`);
+});
 import { Client, GatewayIntentBits, EmbedBuilder, ActionRowBuilder, StringSelectMenuBuilder, StringSelectMenuOptionBuilder } from 'discord.js';
 import dotenv from 'dotenv';
 
